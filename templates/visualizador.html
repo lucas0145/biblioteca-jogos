@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+
+{% block titulo %}
+
+<title>Visualizador</title>
+
+{% endblock %}
+
+{% block style %} 
+
+<style>
+    body{
+        box-sizing: border-box;
+        margin: 0;
+    }
+    table{
+        width: 90vw;
+        border-collapse: collapse;
+        margin: 4vb 5vw;
+
+        th{
+            height: 3vb;
+            border: 1px black solid;
+            border-collapse: collapse;
+        }
+        td{
+            height: 3vb;
+            border: 1px black solid;
+            border-collapse: collapse;
+            padding-left: 1vw;
+        }
+    }
+
+</style>
+
+{% endblock %}
+
+{% block body %}
+
+<table>
+    <tr>
+        {% for key in biblioteca[0].keys() %}
+        
+            <th>{{ key | upper | replace("_", " ") }}</th>
+        
+        {% endfor %}
+    </tr>
+    {% for jogo in biblioteca %}
+        <tr>
+
+            {% for item in jogo.values() %}
+                <td>{{ item }}</td>
+            {% endfor %}
+        </tr>
+    {% endfor %}
+</table>
+
+{% endblock %}

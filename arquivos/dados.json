@@ -1,0 +1,29 @@
+[
+    {
+        "id": "1",
+        "titulo": "Minecraft",
+        "desenvolvedor": "Notch",
+        "genero": "Sobrevivencia",
+        "data_lancamento": 2006,
+        "distribuidora": "Mojang",
+        "tempo_jogo": 8
+    },
+    {
+        "id": "2",
+        "titulo": "Elden Ring",
+        "desenvolvedor": "FromSoftware",
+        "genero": "SoulsLike",
+        "data_lancamento": 2001,
+        "distribuidora": "From Software",
+        "tempo_jogo": 8
+    },
+    {
+        "id": 3,
+        "titulo": "Silent Hill",
+        "desenvolvedor": "Konami",
+        "genero": "Terror",
+        "data_lancamento": 2010,
+        "distribuidora": "Konami",
+        "tempo_jogo": "401"
+    }
+]

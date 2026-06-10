@@ -1,0 +1,49 @@
+{% extends 'visualizador.html' %}
+
+{% block titulo %}
+<title>Formulario Criação</title>
+{% endblock %}
+
+{% block style %} 
+
+<style>
+    body{
+        box-sizing: border-box;
+        margin: 0;
+    }
+    form{
+        width: 20vw;
+        height: 20vb;
+        border-collapse: collapse;
+        margin: 4vb 5vw;
+        display: grid;
+        row-gap: 2vb;
+        font-size: 1.3rem;
+
+        label{
+            width: 100%;
+            display: grid;
+            grid-template-columns: 50% 50%;
+        }
+    }
+
+</style>
+
+{% endblock %}
+
+{% block body %}
+
+<h2>Formulario para Criar Jogo</h2>
+
+<form action="/visualizador/criar" method="POST">
+    <label for="">Titulo: <input type="text" name="titulo" id="" required></label>
+    <label for="">Desenvolvedor: <input type="text" name="desenvolvedor" id="" required></label>
+    <label for="">Genero: <input type="text" name="genero" id="" required></label>
+    <label for="">Ano de Lançamento: <input type="text" name="anoL" id="" required></label>
+    <label for="">Distribuidora: <input type="text" name="distribuidora" id="" required></label>
+    <label for="">Tempo de Jogo: <input type="text" name="tempoJ" id="" required></label>
+
+    <button type="submit">Cadastrar</button>
+</form>
+
+{% endblock %}

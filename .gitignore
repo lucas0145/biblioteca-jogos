@@ -1,0 +1,12 @@
+__pycache__/
+venv/
+
+# Comandos git
+
+# git status
+# git pull
+# git init
+# git add .
+# git commit -m "Nome Commit"
+# git remove add origin "link repositorio"
+# git push
